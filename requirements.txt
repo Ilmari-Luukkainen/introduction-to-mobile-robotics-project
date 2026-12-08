@@ -2,3 +2,4 @@ numpy
 modern-robotics
 pytest
 mujoco
+matplotlib
