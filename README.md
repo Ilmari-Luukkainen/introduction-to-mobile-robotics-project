@@ -26,6 +26,10 @@ introduction-to-mobile-robotics-project-main/
 ├── trajectory.py
 ├── robot_control.py
 ├── so101_mujoco_utils.py
+├── so101_mujoco_utils.py
+├── so101_utils.py
+├── lerobot_demo.py
+├── hardware_log.csv
 │
 ├── test_fk.py
 ├── test_ik.py
@@ -57,6 +61,7 @@ The project uses Python and the following main libraries:
 - MuJoCo
 - Matplotlib
 - Pytest
+- LeRobot
 
 Python 3.12 was used for the development and testing
 environment.
@@ -162,15 +167,16 @@ should not be interpreted as physical hardware results.
 
 ## 10. Physical Robot Demonstration
 
-The final project includes deployment and testing on
-the physical LeRobot SO-101 robotic arm.
+The Cartesian controller was deployed on the physical
+LeRobot SO-101 arm using `lerobot_demo.py` and 
+`so101_utils.py`. The robot traces a 6 × 6 cm horizontal
+square trajectory and saves the logged data to `hardware_log.csv`.
 
-The hardware demonstration is intended to execute
-a predefined Cartesian path using the implemented
-inverse-kinematics-based controller.
+Running on Hardware
 
-Physical robot results should be documented separately
-from the MuJoCo simulation results.
+1. Connect the SO-101 arm (USB and power) and ensure the calibration file is available.
+2. Update `PORT_ID` (e.g., `COM11`) in `lerobot_demo.py` to match your COM port.
+3. Run the demonstration in an environment with `lerobot` installed.
 
 ## 11. Project Contributors
 
@@ -180,3 +186,8 @@ the Introduction to Robotic Manipulation course.
 Each team member contributed to the kinematic modelling,
 control implementation, simulation validation, and
 physical robot demonstration.
+
+Contributors: 
+Riina Nyrkkö (2316080)
+Ilmari Luukkainen (2304786)
+Ayesha Saleem (2510210)
